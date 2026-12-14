@@ -1,6 +1,6 @@
 ## vivado_8_bit_alu
-## REG NUM :
-## NAME :
+## REG NUM : 212226370001
+## NAME : Kristina R Katherin
 ## EXPERIMENT – 3  8-BIT ALU IMPLEMENTATION USING FPGA
 ## Title  
 Design and Implementation of an 8-bit ALU on Spartan-7 Boolean FPGA Board Using Vivado
@@ -189,6 +189,8 @@ set_property -dict {PACKAGE_PIN H2 IOSTANDARD LVCMOS33} [get_ports {btn[2]}]
 set_property -dict {PACKAGE_PIN J1 IOSTANDARD LVCMOS33} [get_ports {btn[3]}]
 ```
 ## OUTPUT
+<img width="1090" height="649" alt="image" src="https://github.com/user-attachments/assets/a5b89f5f-ffab-4251-9a65-d6d5d1e80009" />
+
 
 ## Result
 The ALU was designed, simulated, synthesized, and implemented successfully on the Boolean FPGA board.
